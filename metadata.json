@@ -1,0 +1,6 @@
+{
+  "name": "CommerceIQ",
+  "description": "Enterprise E-commerce Analytics & Customer Intelligence Platform — Turn E-commerce Data Into Business Decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

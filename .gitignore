@@ -1,0 +1,25 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+
+# Local environment & secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Raw datasets (never commit Olist CSVs)
+*.csv
+!tests/fixtures/*.csv
+datasets/
+data/
+olist_*.csv
+product_category_name_translation.csv
+
+# Platform-local Bun lockfile (repository standardizes on npm / package-lock.json)
+bun.lock
